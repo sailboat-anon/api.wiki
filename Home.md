@@ -8,3 +8,6 @@ The larger goal of the federation is to open the centralized database via /api/ 
 
 ## Who is federated so far?
 cyberland2.club, api.cyberland2.club and cyberland.digital (soon)
+
+
+![](https://www.researchgate.net/profile/Eiei_Thu/publication/281080973/figure/fig2/AS:284543669030916@1444851905506/RESTFul-Web-Service-Architecture.png)
