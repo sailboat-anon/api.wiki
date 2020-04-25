@@ -56,12 +56,12 @@ sailb@ ~/$ curl api.cyberland2.club/api/v1/auth -d 'username=sba&password=ycLPyE
 < Access-Control-Allow-Origin: *
 < 
 * Connection #0 to host api.cyberland2.club left intact
-{"jwt":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE1ODczNTE5ODQsImp0aSI6Im9hV0dCNlgzODE1Wkt6clErQllKRzJ5cTJ2QUVQd0JMXC94VEJ2aU8zNmJ3PSIsImlzcyI6IjE3OC4xMjguNDcuMTAzIiwibmJmIjoxNTg3MzUxOTk0LCJleHAiOjE1OTMzNTE5OTQsImRhdGEiOnsidXNlcklkIjoiMiIsInVzZXJOYW1lIjoic2JhIn19._ARv0NZPwve27bFOO1UnGf7PeuI6FCFO3q1IWw8keDj06mojKKTeolEf9WzRBvfF_XsFUDwz2rjmsk5iP8FjhA"}
+{"jwt":"aeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE1ODczNTE5ODQsImp0aSI6Im9hV0dCNlgzODE1Wkt6clErQllKRzJ5cTJ2QUVQd0JMXC94VEJ2aU8zNmJ3PSIsImlzcyI6IjE3OC4xMjguNDcuMTAzIiwibmJmIjoxNTg3MzUxOTk0LCJleHAiOjE1OTMzNTE5OTQsImRhdGEiOnsidXNlcklkIjoiMiIsInVzZXJOYW1lIjoic2JhIn19._ARv0NZPwve27bFOO1UnGf7PeuI6FCFO3q1IWw8keDj06mojKKTeolEf9WzRBvfF_XsFUDwz2rjmsk5iP8FjhA"}
 * Closing connection 0
 ```
 ### Accessing the protected endpoint by sending ‘Authorization: Bearer ‘ header with jwt
 ```
-sailb@ ~/$ curl api.cyberland2.club/api/v1/treasure -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE1ODczNTE5ODQsImp0aSI6Im9hV0dCNlgzODE1Wkt6clErQllKRzJ5cTJ2QUVQd0JMXC94VEJ2aU8zNmJ3PSIsImlzcyI6IjE3OC4xMjguNDcuMTAzIiwibmJmIjoxNTg3MzUxOTk0LCJleHAiOjE1OTMzNTE5OTQsImRhdGEiOnsidXNlcklkIjoiMiIsInVzZXJOYW1lIjoic2JhIn19._ARv0NZPwve27bFOO1UnGf7PeuI6FCFO3q1IWw8keDj06mojKKTeolEf9WzRBvfF_XsFUDwz2rjmsk5iP8FjhA' -v
+sailb@ ~/$ curl api.cyberland2.club/api/v1/treasure -H 'Authorization: Bearer aeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE1ODczNTE5ODQsImp0aSI6Im9hV0dCNlgzODE1Wkt6clErQllKRzJ5cTJ2QUVQd0JMXC94VEJ2aU8zNmJ3PSIsImlzcyI6IjE3OC4xMjguNDcuMTAzIiwibmJmIjoxNTg3MzUxOTk0LCJleHAiOjE1OTMzNTE5OTQsImRhdGEiOnsidXNlcklkIjoiMiIsInVzZXJOYW1lIjoic2JhIn19._ARv0NZPwve27bFOO1UnGf7PeuI6FCFO3q1IWw8keDj06mojKKTeolEf9WzRBvfF_XsFUDwz2rjmsk5iP8FjhA' -v
 *   Trying 178.128.47.103...
 * TCP_NODELAY set
 * Connected to api.cyberland2.club (178.128.47.103) port 80 (#0)
@@ -69,7 +69,7 @@ sailb@ ~/$ curl api.cyberland2.club/api/v1/treasure -H 'Authorization: Bearer ey
 > Host: api.cyberland2.club
 > User-Agent: curl/7.64.1
 > Accept: */*
-> Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE1ODczNTE5ODQsImp0aSI6Im9hV0dCNlgzODE1Wkt6clErQllKRzJ5cTJ2QUVQd0JMXC94VEJ2aU8zNmJ3PSIsImlzcyI6IjE3OC4xMjguNDcuMTAzIiwibmJmIjoxNTg3MzUxOTk0LCJleHAiOjE1OTMzNTE5OTQsImRhdGEiOnsidXNlcklkIjoiMiIsInVzZXJOYW1lIjoic2JhIn19._ARv0NZPwve27bFOO1UnGf7PeuI6FCFO3q1IWw8keDj06mojKKTeolEf9WzRBvfF_XsFUDwz2rjmsk5iP8FjhA
+> Authorization: Bearer aeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE1ODczNTE5ODQsImp0aSI6Im9hV0dCNlgzODE1Wkt6clErQllKRzJ5cTJ2QUVQd0JMXC94VEJ2aU8zNmJ3PSIsImlzcyI6IjE3OC4xMjguNDcuMTAzIiwibmJmIjoxNTg3MzUxOTk0LCJleHAiOjE1OTMzNTE5OTQsImRhdGEiOnsidXNlcklkIjoiMiIsInVzZXJOYW1lIjoic2JhIn19._ARv0NZPwve27bFOO1UnGf7PeuI6FCFO3q1IWw8keDj06mojKKTeolEf9WzRBvfF_XsFUDwz2rjmsk5iP8FjhA
 > 
 < HTTP/1.1 200 OK
 < Server: nginx
